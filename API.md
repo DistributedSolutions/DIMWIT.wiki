@@ -53,7 +53,10 @@
                     },
                     "tags": {
                         "max": 4,
-                        "tags": []
+                        "tags": [
+                            "action",
+                            "classic"
+                        ]
                     },
                     "suggestedchannels": {
                         "hashlist": []
