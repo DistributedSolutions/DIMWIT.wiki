@@ -188,4 +188,35 @@
                 "id": 0
             }        
 
+## /api -- (get-stats)
+
+### get-stats [POST]
+
+
++ Request (application/json)
+
+
+
+    + Body
+
+            {
+                "jsonrpc": "2.0",
+                "id": 0,
+                "method": "get-stats",
+                "params": ""
+            }        
+
++ Response 200 (application/json)
+
+
+
+    + Body
+
+            {
+                "result": {
+                    "totalchannels": 5,
+                    "totalcontent": 2
+                },
+                "id": 0
+            }        
 
