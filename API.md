@@ -54,8 +54,8 @@
                     "tags": {
                         "max": 4,
                         "tags": [
-                            "CLIT",
-                            "Steve"
+                            "Action",
+                            "Drama"
                         ]
                     },
                     "suggestedchannels": {
